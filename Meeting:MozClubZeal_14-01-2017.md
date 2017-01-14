@@ -1,0 +1,10 @@
+# Mozilla Club Zeal Meeting Minutes 14-01-2017
+
+## Meeting Time and Venue
+
+Day and Date: Saturday, 14th Jan 2017  
+Venue: Room No. 503, Computer Department, ZES's ZCOER
+
+## Participants
+
+## Agenda
