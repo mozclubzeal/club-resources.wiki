@@ -6,5 +6,12 @@ Day and Date: Saturday, 14th Jan 2017
 Venue: Room No. 503, Computer Department, ZES's ZCOER
 
 ## Participants
+* Dhanesh B. Sabane
+* Devansh Gupta
+* Omkar Patil
+* Sonali Acharya
+* Yash Kulkarni
+* Akshata Kulkarni
+* Gayatri Keskar
 
 ## Agenda
