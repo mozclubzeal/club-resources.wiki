@@ -13,5 +13,10 @@ Venue: Room No. 503, Computer Department, ZES's ZCOER
 * Yash Kulkarni
 * Akshata Kulkarni
 * Gayatri Keskar
+* Shubham Priyadarshi
+* Snehal Samak
 
 ## Agenda
+1. Introduce Mozilla Campus Clubs  
+2. Register names for lead positions  
+3. Call for edits on club website
